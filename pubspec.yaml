@@ -15,7 +15,7 @@ dev_dependencies:
   very_good_analysis: ^11.0.0
 
 melos:
-  repository: https://github.com/softistx/nxgt-flutter
+  repository: https://github.com/softistx/flutter
   sdkPath: auto
 
   command:

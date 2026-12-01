@@ -4,10 +4,10 @@ description: >-
   dates, display, overlays, selection, collections, feedback, themes. Accessible,
   French and English.
 version: 0.3.0
-homepage: https://github.com/softistx/nxgt-flutter/tree/develop/packages/nxgt_material
-repository: https://github.com/softistx/nxgt-flutter
-issue_tracker: https://github.com/softistx/nxgt-flutter/issues
-documentation: https://github.com/softistx/nxgt-flutter/tree/develop/packages/nxgt_material/doc
+homepage: https://github.com/softistx/flutter/tree/develop/packages/nxgt_material
+repository: https://github.com/softistx/flutter
+issue_tracker: https://github.com/softistx/flutter/issues
+documentation: https://github.com/softistx/flutter/tree/develop/packages/nxgt_material/doc
 
 topics:
   - material-design

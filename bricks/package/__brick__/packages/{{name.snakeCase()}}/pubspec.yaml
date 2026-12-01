@@ -2,9 +2,9 @@ name: {{name.snakeCase()}}
 description: >-
   {{{description}}}
 version: 0.0.1
-homepage: https://github.com/softistx/nxgt-flutter/tree/develop/packages/{{name.snakeCase()}}
-repository: https://github.com/softistx/nxgt-flutter
-issue_tracker: https://github.com/softistx/nxgt-flutter/issues
+homepage: https://github.com/softistx/flutter/tree/develop/packages/{{name.snakeCase()}}
+repository: https://github.com/softistx/flutter
+issue_tracker: https://github.com/softistx/flutter/issues
 
 {{#flutter}}platforms:
   android:

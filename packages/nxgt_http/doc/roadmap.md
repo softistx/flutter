@@ -16,4 +16,4 @@ Nothing in progress.
   token refresh shared by concurrent calls, safe retries, redacted logging and
   cancellation of a call or a whole screen's calls. Published on
   [pub.dev](https://pub.dev/packages/nxgt_http) as 0.1.0
-  ([#10](https://github.com/softistx/nxgt-flutter/issues/10)).
+  ([#10](https://github.com/softistx/flutter/issues/10)).
