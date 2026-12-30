@@ -12,7 +12,7 @@ workspace:
 
 dev_dependencies:
   melos: ^8.10.2
-  very_good_analysis: ^11.1.0
+  very_good_analysis: ^11.0.0
 
 melos:
   repository: https://github.com/softistx/flutter
