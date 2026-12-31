@@ -38,7 +38,7 @@ dependencies:
   intl: ^0.20.3
 
 dev_dependencies:
-  alchemist: ^0.14.1
+  alchemist: ^0.15.0
   flutter_test:
     sdk: flutter
 
